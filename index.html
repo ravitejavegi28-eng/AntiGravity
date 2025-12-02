@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Creative Frontend Developer Portfolio showcasing modern web design and interactive experiences.">
+    <meta name="keywords" content="Frontend Developer, Portfolio, Web Design, JavaScript, CSS, HTML, Creative">
+    <meta name="author" content="Frontend Developer">
+    <title>Creative Frontend Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header id="header">
+        <nav class="container">
+            <a href="#" class="logo">Dev<span class="text-gradient">.Port</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <p class="subtitle">Hello, I'm a</p>
+                    <h1>Frontend <br><span class="text-gradient">Developer</span></h1>
+                    <p class="description">
+                        I craft digital experiences with pixel-perfect precision and interactive magic.
+                        Building the future of the web, one line of code at a time.
+                    </p>
+                    <div class="cta-group">
+                        <a href="#projects" class="btn">View Work</a>
+                        <a href="#contact" class="btn btn-outline">Let's Talk</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="glow-circle"></div>
+                    <div class="code-card glass">
+                        <div class="card-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="card-body">
+                            <code>
+                                <span class="keyword">const</span> <span class="var">developer</span> = {<br>
+                                &nbsp;&nbsp;name: <span class="string">"Raviteja Vegi"</span>,<br>
+                                &nbsp;&nbsp;skills: [<span class="string">"HTML"</span>, <span class="string">"CSS"</span>, <span class="string">"JS"</span>],<br>
+                                &nbsp;&nbsp;passion: <span class="bool">true</span><br>
+                                };
+                            </code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            I'm a passionate Frontend Developer with a keen eye for design and a love for
+                            clean,
+                            efficient code.
+                            I specialize in building responsive, user-friendly websites and applications
+                            that solve
+                            real-world problems.
+                        </p>
+                        <p>
+                            My journey started with a curiosity about how the web works, which quickly
+                            turned into a
+                            career obsession.
+                            I'm constantly learning new technologies and best practices to stay ahead of the
+                            curve.
+                        </p>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-card glass">
+                            <h3>10+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat-card glass">
+                            <h3>Fresh</h3>
+                            <p>Perspective</p>
+                        </div>
+                        <div class="stat-card glass">
+                            <h3>100%</h3>
+                            <p>Commitment</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">My <span class="text-gradient">Skills</span></h2>
+                <div class="skills-grid">
+                    <!-- Frontend -->
+                    <div class="skill-category glass">
+                        <h3>Frontend Core</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">JavaScript (ES6+)</span>
+                            <span class="skill-tag">React.js</span>
+                            <span class="skill-tag">Tailwind CSS</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-category glass">
+                        <h3>Tools & Others</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Git & GitHub</span>
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">Responsive Design</span>
+                            <span class="skill-tag">SEO Basics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+                <div class="projects-grid">
+                    <p style="text-align: center; color: var(--text-muted); grid-column: 1 / -1;">Projects
+                        coming
+                        soon...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Get In <span class="text-gradient">Touch</span></h2>
+                <div class="contact-container glass">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                    <div class="contact-info">
+                        <h3>Let's Connect</h3>
+                        <p>I'm currently available for freelance work or full-time opportunities.</p>
+                        <div class="social-links">
+                            <a href="https://github.com/ravitejavegi28-eng" target="_blank"
+                                class="social-link">GitHub</a>
+                            <a href="https://www.linkedin.com/in/ravi-teja-vegi-285654383/" target="_blank"
+                                class="social-link">LinkedIn</a>
+                            <a href="https://www.instagram.com/ravi.teja1618/" target="_blank"
+                                class="social-link">Instagram</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Frontend Developer. Built with <span style="color: var(--accent-primary)">&#9829;</span>
+            and
+            Code.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
